@@ -1,0 +1,43 @@
+
+
+Evaluation and Feedback
+CMSI 4072 project ~ Spring 2024
+Hunter Krasa and Adam Traficanti
+Moody project
+=============================================
+
+Software Development Plan Document:
+---------------------------------------------
+-- General Comments
+   Very good work on this document, guys!  I like that you put it in context
+   by saying it fills the void in Spotify analysis, and having the major
+   deadlines in the introduction is unorthodox but nice.
+
+-- Introduction Section
+   Perfect ~ no further comments, nothing to add for the second submission.
+
+-- Project Resources Section
+   Perfect ~ no further comments, nothing to add for the second submission.
+
+-- Project Organization Section
+   Perfect ~ no further comments, nothing to add for the second submission.
+
+-- Project Schedule Section
+   The Gantt chart is very hard to read since squeezing it to fit on the
+   portrait orientation makes its text so tiny.  I suggest either making a
+   separate document, putting it on a landscape oriented page, or splitting
+   it into two parts, with part one being the first half of the project and
+   part two the second half.
+
+=============================================================================
+your score:  9.5% out of 10% which is an A
+
+Good job overall!  Make the changes for the second submission as suggested
+above and you'll get the full 10% on this document.
+
+=============================================================================
+SECOND EVALUATION:
+
+your score:  9.5% out of 10% which is an A
+
+No updates made to this document that I can see.

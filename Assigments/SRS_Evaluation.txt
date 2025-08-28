@@ -1,0 +1,51 @@
+
+
+Evaluation and Feedback
+CMSI 4072 project ~ Spring 2024
+Hunter Krasa and Adam Traficanti
+Moody project
+==============================
+
+Software Requirements Specification Document:
+---------------------------------------------
+-- Introduction Section
+   This section is perfect ~ no additional comments, nothing else needed.
+
+-- Functional Requirements
+   This section is OK, but it seems like for an application as sophisticated
+   as this there should be more functional requirements.  You have the right
+   form, though, with the numbering and the use of 'will' and 'should'
+   statements.
+
+   The other thing to make sure of is that you have no "and" wording in any
+   of your requirements.  If you see that word in a requirement statement,
+   it means you should probably split that requirement into two or more
+   statements.
+
+-- Performance Requirements
+   I think you can come up with at least a couple more requirements in this
+   section.  For example, you could specify the maximum time it will take to
+   load the application.  You could also specify that you will provide a
+   progress bar or some other indication if the duration of some operation
+   takes longer than a certain threshold.  There are other things, too.
+
+-- Environment Requirements
+   This section is fine, although you *could* specify the hardware that you
+   use to run it along with the software you use to develop it.  Otherwise,
+   no additional comments, nothing else needed.
+
+
+=============================================================================
+your score:  9.5% out of 10% which is an A
+
+All in all, not a bad first effort, you just need to fill in more specifics.
+
+Make the changes for the second submission as suggested above, including
+several more requirements, and you'll get the full 10% on this document.
+
+=============================================================================
+SECOND EVALUATION:
+
+your score:  9.5% out of 10% which is an A
+
+No updates made to this document that I can see.

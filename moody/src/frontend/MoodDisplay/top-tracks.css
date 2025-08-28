@@ -1,0 +1,22 @@
+/* top-tracks.css */
+/* NOT USING THIS CSS YET */
+/* Style for the box container */
+.top-tracks-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  max-height: 70vh;
+  font-family: monospace;
+  padding: 30px;
+  background: linear-gradient(to top, #c0a2fc, #6d46bb);
+  border: 10px solid #000000;
+  border-bottom: 0px;
+}
+
+.scrollable-list-container {
+  overflow-y: auto;
+}
+
+.top-tracks-container h2 {
+  color: black;
+}

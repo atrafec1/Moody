@@ -1,0 +1,22 @@
+.song-recs-container {
+  padding: 30px;
+  background: linear-gradient(to right, #c0a2fc, #6d46bb);
+  border: 10px solid #000000;
+  max-width: auto;
+  font-family: monospace;
+}
+
+.song-list {
+  list-style: none;
+  padding: 0;
+}
+
+
+.song-item {
+  display: flex;
+  align-items: center;
+}
+
+.song-details {
+  flex: 1; /* Takes the remaining space */
+}

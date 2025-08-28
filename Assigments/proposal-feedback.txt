@@ -1,0 +1,31 @@
+
+
+Evaluation and Feedback
+CMSI 4072 project ~ Spring 2024
+Hunter Krasa and Adam Traficanti
+Moody project
+==============================
+
+Proposal Document:
+------------------
+   Nice start on the document, but it needs more; take a look at the course
+   web page for 'proposal' and see what should be in there.  At the moment,
+   you have top-level information about the algorithm and weighting, but you
+   don't have anything about the user experience or how it will operate in
+   the document.  Likewise, there's no justification section.  I'm assuming,
+   of course, that the README.md document in the 'moody' folder of your
+   project repo is what you are using for your proposal document...
+
+Proposal Presentation:
+----------------------
+   Good job on the presentation!  The slides look great, your justification
+   of both the project goals and the applicability to the course are well-
+   thought-out and clear.  Eye-catching design, and very complete.  You two
+   also did a great job of talking rather than reading so the audience felt
+   included and engaged.
+
+
+=============================================================================
+your score:  4% out of 5% which is a B-minus
+
+Great job on the presentation but you need more for a proposal document...

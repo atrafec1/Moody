@@ -1,0 +1,16 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+  height: 100vh;
+}
+
+.quadrant {
+  background-color: #7f7a7a66;
+  border-radius: 20px;
+  border: 2px solid #1e1d1d63;
+  width: calc(100% - 5px);
+  height: calc(100% - 5px);
+}

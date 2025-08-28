@@ -1,0 +1,38 @@
+/* MoodDescription.css */
+
+.MoodDescriptionContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px;  
+    color: #fff;
+    height: 70vh;
+  }
+  
+  .MoodDescriptionContainer h2 {
+    font-size: 24px;
+    font-family: monospace;
+
+  }
+  
+  .MoodDescriptionContainer img {
+    max-width: 100%;
+    max-height: 400px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .scrollable-list-container {
+    overflow-y: auto;
+  }
+  
+  .MoodDescriptionContainer p {
+    font-family: monospace;
+    font-size: 18px;
+    line-height: 1.6;
+
+    
+  }
+  
